@@ -27,7 +27,7 @@ I decided to include in an alternate pathway for the player to take, however the
 
 BRIDGE
 
-In this top down image, the player travels outside onto the bridge and comes across more enemies and more boxes, the boxes and enemies are meant to introduce to the player that they must use the boxes to hide behind, peak, and fire at these enemies ahead of them, and once they travel to the other side, they will be rewarded with another new weapon to use. For the story, since the player cannot open the door, they have to find an alternate pathweay to get inside the castle.
+In this top down image, the player travels outside onto the bridge and comes across more enemies and more boxes, the boxes and enemies are meant to introduce to the player that they must use the boxes to hide behind, peak, and fire at these enemies ahead of them, and once they travel to the other side, they will be rewarded with another new weapon to use. For the story, since the player cannot open the door, they have to find an alternate pathway to get inside the castle.
 
 ![SAR4](https://user-images.githubusercontent.com/91509564/201852409-defcc659-435d-4645-bd06-e59d721d52bf.jpg)
 
