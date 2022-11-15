@@ -32,3 +32,14 @@ In this top down image, the player travels outside onto the bridge and comes acr
 ![SAR4](https://user-images.githubusercontent.com/91509564/201852409-defcc659-435d-4645-bd06-e59d721d52bf.jpg)
 
 
+TREE GARDEN
+
+Here, for the gameplay, this is meant to introduce to the player the rise of the levels difficulty with more slightly powerful weapons waiting for the player inside, there are health packs inside the room as well for the player if they need more health packs. And for the story, this is meant to show more of what was going on inside the castle, who were the royal family, why would they create this room for the tree? What is the secret behind it? The player has not found the source yet, so they must continue on in the level.
+
+![SAR5](https://user-images.githubusercontent.com/91509564/201853434-145a7509-fe80-43d0-97ef-8dfa93a58806.jpg)
+
+GREAT HALL
+
+In this room, it is the largest part of the level, since there are up to 5 floors, and the player can see above there are more areas that have not been investigate to find the source of the mysterious energy. the player then sees more boxes and more gear, meaning whoever is here, didn't come alone, in fact it looks like soldiers came here and must've taken over the castle as their hide out, so they decided to take some gear to this castle. Another thing too is that the player notices there are more enemies on the floor they are on and the one above, and so they continue on in their journey to find the source of the mysterious energy.
+
+![SAR6](https://user-images.githubusercontent.com/91509564/201853929-e5ba5390-4c11-4409-97ea-f04f6c5fcb50.jpg)
