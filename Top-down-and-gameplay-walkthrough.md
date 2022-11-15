@@ -43,3 +43,9 @@ GREAT HALL
 In this room, it is the largest part of the level, since there are up to 5 floors, and the player can see above there are more areas that have not been investigate to find the source of the mysterious energy. the player then sees more boxes and more gear, meaning whoever is here, didn't come alone, in fact it looks like soldiers came here and must've taken over the castle as their hide out, so they decided to take some gear to this castle. Another thing too is that the player notices there are more enemies on the floor they are on and the one above, and so they continue on in their journey to find the source of the mysterious energy.
 
 ![SAR6](https://user-images.githubusercontent.com/91509564/201853929-e5ba5390-4c11-4409-97ea-f04f6c5fcb50.jpg)
+
+THE MYSTERIOUS ROOM
+
+In this final room, the player finds a secret room that was built inside the castle they needed to find as this room is the source to the mysterious energy they have been looking for, but the appearance of the room looks completely different from how the castle looked. The castle looks old and abandoned of course since it has existed for a long time, but this rooms looks more hellish, in fact its almost as if the player had somehow traveled from the Earth to Hell. As the player progress inside, the enemies inside are more tough since the enemies are hellish looking, none of the other enemies like the grunts or enforcers can be seen except for only one room. The difficulty of these enemies have changed from easy, normal, to hard now since these enemies have more health, and the dark knights can fire multiple projectiles to the player.
+
+![SAR7](https://user-images.githubusercontent.com/91509564/201857942-72a9417a-0434-45b1-a867-53d265e1a105.jpg)
