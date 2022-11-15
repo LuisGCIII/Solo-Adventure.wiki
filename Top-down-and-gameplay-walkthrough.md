@@ -19,5 +19,10 @@ In this 2D image, the hallway is on the left side of the starting room. After th
 
 ![SAR3](https://user-images.githubusercontent.com/91509564/201851055-810e36f9-b1be-4fd8-82b9-efb744dda707.jpg)
 
-BRIDGE
+SECRET PATHWAY
 
+I decided to include in an alternate pathway for the player to take, however they do not know this, in fact this is a secret, this is an optional pathway the player can choose to make, if they do not take this pathway, nothing bad will happen, this was just a secret alternate pathway for the player to take if they were to find the secret room containing the key to unlock the door to the secret pathway, and if they do take it, they can skip the bridge pathway, all of this, is for the purpose of the gameplay and when it comes to the story, you can think of this as these enemies in the secret pathway were thrown in there to try and keep all the enemies inside a room to keep them in there, however, it looks like they couldn't get all the enemies in the room to get rid of them or keep them away.
+
+![SARSecret](https://user-images.githubusercontent.com/91509564/201851681-74b99177-9e52-48c5-aad4-cbc6c0a7bb89.jpg)
+
+BRIDGE
