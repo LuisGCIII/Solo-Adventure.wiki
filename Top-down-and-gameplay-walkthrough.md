@@ -26,3 +26,5 @@ I decided to include in an alternate pathway for the player to take, however the
 ![SARSecret](https://user-images.githubusercontent.com/91509564/201851681-74b99177-9e52-48c5-aad4-cbc6c0a7bb89.jpg)
 
 BRIDGE
+
+In this top down image, the player travels outside onto the bridge and comes across more enemies and more boxes, the boxes and enemies are meant to introduce to the player that they must use the boxes to hide behind, peak, and fire at these enemies ahead of them, and once they travel to the other side, they will be rewarded with another new weapon to use. For the story, since the player cannot open the door, they have to find an alternate pathweay to get inside the castle.
