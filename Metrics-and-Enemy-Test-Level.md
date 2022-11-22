@@ -6,12 +6,10 @@ When creating a standard path, I wanted to understand how many blocks you can pl
 
 ![Screenshot (804)](https://user-images.githubusercontent.com/91509564/203236552-390c76a2-bedf-4d20-acf3-df1a2d1ff069.png)
 
-When creating a pathway to a door, I wanted the floor to be as wide as the door, and I created the wall the be as tall as the door. And so after creating the hallway with the door, I saw that if I want the floor to be the same length as the door, the floor would have to be 10 blocks wide, and if you want the wall to be the same height as the door, you would need to make the wall 13 blocks tall.
+When creating a pathway to a door, I wanted the floor to be as wide as the door, and I created the wall the be as tall as the door. And so after creating the hallway with the door, I saw that if I want the floor to be the same length as the door, the floor would have to be 10 blocks wide, and if you want the wall to be the same height as the door, you would need to make the wall 13 blocks tall. Since the hallway is meant to match the same measurement as the door, the ceiling would be 10 blocks wide.
 
 ![Screenshot (808)](https://user-images.githubusercontent.com/91509564/203237591-d5055b60-8ea8-4b52-b52d-a25d232dc877.png)
 
-
-What is the height and width of standard cover?
 So I created 4 sets of walls, the first one was 1x1, the second wall was 2x2, the third wall was 3x3, and the last floor was made 4x4. I created these 4 walls to test to see which ones would actually cover the player, of course the first two would not give the player any cover, you would think the third wall could actually give the player cover, except their head would be peeking out for the enemies to aim for. I found out that the 4x4 is the best choice for the player as it actually covers the player from enemy fire.
 
 ![Screenshot (778)](https://user-images.githubusercontent.com/91509564/203241488-1169d6c5-2579-4f35-8d00-cdab1ee3952c.png)
@@ -32,17 +30,13 @@ I even used this method to test to see how far the player could jump across if t
 ![Screenshot (811)](https://user-images.githubusercontent.com/91509564/203245400-780eec80-d274-43ab-8861-8d4be2597602.png)
 ![Screenshot (838)](https://user-images.githubusercontent.com/91509564/203245429-2bfbe0ae-c4fe-4a65-9cc2-1e2f45df478b.png)
 
-How tall is your stair step height? The player should be able to run up it and it should look correct.
-I created 3 sets of stairs to see which set of stairs would be perfect for the player to use. The first set of stairs would be the only set of stairs the player can easily go up and down on, the second set of stairs, the player has to jump in order to use the set of stairs, and in the third one the player can't reach the set of stairs.
+The player should be able to run up it and it should look correct. I created 3 sets of stairs to see which set of stairs would be perfect for the player to use. The first set of stairs would be the only set of stairs the player can easily go up and down on, the second set of stairs, the player has to jump in order to use the set of stairs, and in the third one the player can't reach the set of stairs.
 
 ![Screenshot (813)](https://user-images.githubusercontent.com/91509564/203247523-b6a6dac1-e998-4fc3-a449-d7a07f775678.png)
 
-How steep of a walkable ramp do you want to use?
 I created 3 sets of ramps, each of them were 1 block taller from the others, and after testing out the 3 ramps, the third one seemed to be more steep, however the player was able to walk on the ramps, but if the player stops moving the player would slowly slide down the ramp.
 
 ![Screenshot (812)](https://user-images.githubusercontent.com/91509564/203248076-b38ec982-2807-4902-94bc-c5d318fade38.png)
-
-How tall are ceilings in a basic hallway / room?
 
 
 How tall are ceilings in a confined hallway / small room?
