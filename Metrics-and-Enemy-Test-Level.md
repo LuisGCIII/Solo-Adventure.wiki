@@ -19,13 +19,25 @@ So I created 4 sets of walls, the first one was 1x1, the second wall was 2x2, th
 ![Screenshot (806)](https://user-images.githubusercontent.com/91509564/203241510-983e6381-e576-45e8-8473-68456459aac2.png)
 ![Screenshot (807)](https://user-images.githubusercontent.com/91509564/203241515-ccb984bb-2fd5-4ee5-add4-f36de3c1569b.png)
 
-
 How tall is a standard jump up?
-How far is a standard jump forward (should feel natural and easy)
-How far is a difficult jump forward (used sparingly or never)
+I created 4 objects to use to test how high the player could jump, the player was able to jump onto a 1x4, the player was able to jump on a 2x4, the player couldn't jump on the 3x4 and the 4x4.
+
+![Screenshot (837)](https://user-images.githubusercontent.com/91509564/203243321-46c136bb-6410-430d-a44c-02ce7eb70c3b.png)
+
+To test to see how far a player could jump across by doing a standard jump, I created multiple platforms, and what I did was, I would increase the distance by 1 in each set, and after doing so, I was able to find out that the longest jump the player could do by doing a normal jump would be 10 blocks wide.
+
+![Screenshot (810)](https://user-images.githubusercontent.com/91509564/203245107-9ce273cc-6456-4123-9acc-aa3a5901d76f.png)
+
+I even used this method to test to see how far the player could jump across if the player is sprinting and then jumps. And so after testing out how far the player could jump by sprinting, I was able to find out that the player is able to reach to the other platform 15 blocks away if they jump while sprinting.
+
+![Screenshot (811)](https://user-images.githubusercontent.com/91509564/203245400-780eec80-d274-43ab-8861-8d4be2597602.png)
+![Screenshot (838)](https://user-images.githubusercontent.com/91509564/203245429-2bfbe0ae-c4fe-4a65-9cc2-1e2f45df478b.png)
+
 How tall is your stair step height? The player should be able to run up it and it should look correct.
 How steep of a walkable ramp do you want to use?
 How tall are ceilings in a basic hallway / room?
+
+
 How tall are ceilings in a confined hallway / small room?
 How long is a short hallway / small room?
 How long is a long hallway / big room?
