@@ -40,10 +40,29 @@ I created 3 sets of ramps, each of them were 1 block taller from the others, and
 
 
 How tall are ceilings in a confined hallway / small room?
-How long is a short hallway / small room?
-How long is a long hallway / big room?
+I created a short hallway to see how short the hallway could be for the player to enter in, since I know that the wall could be 4 blocks tall to be the same height as the player, but looking back at the start of the map, I mentioned how the floor has to be 3 blocks wide for the player to stand on and to spawn in, I decided to make the wall 5 blocks tall so the player could fit in the small hallway. Once the small hallway was created, it seemed like the perfect small hallway for the player to enter in would have the walls to be 5 blocks tall and for the floor and ceiling to be 4 blocks wide, or if you want to create a small and tight hallway, you can change the floor and ceiling to be 3 blocks wide, and the wall 5 blocks tall.
 
-Test the enemy in confined spaces. Test the enemy on elevated platforms. Test the enemy at range and up close.
-Test the enemy in a group.
-What type of geometry and layouts are best for the enemy?
-Make sure you understand the types of attacks the enemy has and it's relative difficulty, strengths and weaknesses.
+Once I figured out the length and the height, I created my own version of a small hallway, the way how I made my small hallway, I had the hallway to be 13 blocks long, this is so the player would immediately notice that the hallway in front of them is a small one in particular and not an entrance to the next door.
+
+![Screenshot (814)](https://user-images.githubusercontent.com/91509564/203381566-77547da5-1e13-45fe-86bf-1301e0813445.png)
+
+For the next hallway, I wanted to create a hallway slightly bigger from a small hallway, my preferred way of making a long and big room, is to make the wall 11 blocks tall, the floor and the ceiling 12 blocks wide, and for the hallway to be 31 blocks long.
+
+![Screenshot (815)](https://user-images.githubusercontent.com/91509564/203383311-70741d80-af77-49e7-88be-54cbbb07f83d.png)
+
+I created a second floor dedicated to focusing on the enemies I plan on putting in my adventure map. In the first room, it had nothing but grunts waiting for me inside, the room was built to have walls and window gaps for the player and the grunts to use to take cover and peek to fire at each other since the grunts strength is distance, distance is their key advantage since they carry a projectile weapon on them, the grunts will charge towards the player to fire at them in close range, but if they were on a platform, they can just stand there and fire at the player, if they were on a bridge that has a set of stairs to take them down, then the grunt will go towards the player and fire in close range, but their weakness is that they don't have a lock on target aim, so the player can easily avoid their shots by dodging them or taking cover, the grunts can only move towards a wall and that is it, they have no other movement other than jog towards the player.
+
+After taking care of the grunts, up came the Rottweiler's, they spawn in front of the player after the last grunt is killed, the Rottweiler's strength is that they can sprint towards the player and if they are falling behind they will jump towards the player to keep up, if they are close enough to the player, they will attempt to attack the player by jumping towards them. The Rottweiler's weakness is that they do not fire any projectiles, so the player has to run away from them, after the player is far enough from them, the player has to act fast and turn to aim and fire at them, once the player lands a hit on the Rottweiler, they will stop for a moment before continuing to chase after the player, this is when the player as the advantage to keep on shooting at the Rottweiler's, they are easy to hand since it only takes 3 close range shots with the default gun to kill them.
+
+![Screenshot (817)](https://user-images.githubusercontent.com/91509564/203385461-c97c1327-f9d1-4f14-9338-df7bd3468830.png)
+![Screenshot (825)](https://user-images.githubusercontent.com/91509564/203385493-d0db2eb2-83aa-4d66-9bde-7f497a3c4769.png)
+![Screenshot (823)](https://user-images.githubusercontent.com/91509564/203387051-e5304086-6599-4f21-ad64-da020587a4ba.png)
+![Screenshot (824)](https://user-images.githubusercontent.com/91509564/203387067-29de2c18-9054-41b7-9725-451aaae24fb6.png)
+![Screenshot (819)](https://user-images.githubusercontent.com/91509564/203387267-e6195f6d-f3f3-4cc6-86e6-bc41f73ee640.png)
+
+Up next are the enforcers, these are similar to grunts, except you can see their projectiles going towards you so you have time to easily avoid their shots. Since they are similar to the grunts, they share the same strengths and weakness, so I re used the same layout I used for the first room, I did change some of the structures to give more cover and gaps for the player and the enforcers to use to fire at each other. They have slightly have more health than the grunts, so they can be a bit challenging to get rid of but once you know how to handle these enemies, you can easily take care of them.
+
+![Screenshot (818)](https://user-images.githubusercontent.com/91509564/203388077-fddff365-cd69-4183-995b-18d194bdb716.png)
+![Screenshot (826)](https://user-images.githubusercontent.com/91509564/203388116-51c70e26-8c59-494b-bd67-823204bf72e9.png)
+
+In the next room are the knights, the knights are melee weapons so their strength is close range, but their weakness is long range since they can't attack you from a distance, so you must keep your distance from them, after doing so, thats when you attack until they die, if they get closer you easily have to move away and repeat everything until they die. After killing all of the knights up came the death knight. This tall scary looking enemy has TWO  strengths, they have something none of the other enemies I have faced so far have, that is the fact they can damage you BOTH in close range AND long range, if the death knight is in close range, they will attempt to hit you with their sword, but if you are not close enough for them to use their sword, then they will release fire ball projectiles at you, and these fireballs don't go in one direction, he spreads them out. So what is his weakness? Similar to the knights, you have to keep your distance to shoot at them, and if you find any walls or anything you can use to take cover, then use it once the death knight starts firing at you
