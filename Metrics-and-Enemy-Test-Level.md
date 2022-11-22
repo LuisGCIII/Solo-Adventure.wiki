@@ -19,7 +19,6 @@ So I created 4 sets of walls, the first one was 1x1, the second wall was 2x2, th
 ![Screenshot (806)](https://user-images.githubusercontent.com/91509564/203241510-983e6381-e576-45e8-8473-68456459aac2.png)
 ![Screenshot (807)](https://user-images.githubusercontent.com/91509564/203241515-ccb984bb-2fd5-4ee5-add4-f36de3c1569b.png)
 
-How tall is a standard jump up?
 I created 4 objects to use to test how high the player could jump, the player was able to jump onto a 1x4, the player was able to jump on a 2x4, the player couldn't jump on the 3x4 and the 4x4.
 
 ![Screenshot (837)](https://user-images.githubusercontent.com/91509564/203243321-46c136bb-6410-430d-a44c-02ce7eb70c3b.png)
@@ -34,7 +33,15 @@ I even used this method to test to see how far the player could jump across if t
 ![Screenshot (838)](https://user-images.githubusercontent.com/91509564/203245429-2bfbe0ae-c4fe-4a65-9cc2-1e2f45df478b.png)
 
 How tall is your stair step height? The player should be able to run up it and it should look correct.
+I created 3 sets of stairs to see which set of stairs would be perfect for the player to use. The first set of stairs would be the only set of stairs the player can easily go up and down on, the second set of stairs, the player has to jump in order to use the set of stairs, and in the third one the player can't reach the set of stairs.
+
+![Screenshot (813)](https://user-images.githubusercontent.com/91509564/203247523-b6a6dac1-e998-4fc3-a449-d7a07f775678.png)
+
 How steep of a walkable ramp do you want to use?
+I created 3 sets of ramps, each of them were 1 block taller from the others, and after testing out the 3 ramps, the third one seemed to be more steep, however the player was able to walk on the ramps, but if the player stops moving the player would slowly slide down the ramp.
+
+![Screenshot (812)](https://user-images.githubusercontent.com/91509564/203248076-b38ec982-2807-4902-94bc-c5d318fade38.png)
+
 How tall are ceilings in a basic hallway / room?
 
 
