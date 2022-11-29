@@ -46,3 +46,23 @@ Once they enter into room 6, they are introduce to the great hall, the biggest r
 ![Screenshot (894)](https://user-images.githubusercontent.com/91509564/204447523-b6437fd3-edd6-4fec-830f-076148907cd7.png)
 ![Screenshot (895)](https://user-images.githubusercontent.com/91509564/204447536-fb2ad350-b731-42d2-9e65-b27b13d8382d.png)
 ![Screenshot (896)](https://user-images.githubusercontent.com/91509564/204447545-55a7abc9-2c95-47f7-a37c-89d73361485e.png)
+
+The player has now reached the final room, and the theme of this room is completely different compared to the other rooms, as this room has a hellish theme/look to it.
+
+This is meant to be a secret room that was kept hidden inside the castle that the king knew about and kept it a secret from his family. In this room, the player will discover that this room has a meeting room that was used, further on into the room, the player will then see 2 big lava pools in the center of the room. In the center of the room, the player will see two doors, one of them requires another silver key, and the other one needs a GOLD key. So the player must find these 2 keys. If the player were to turn around on the other side of the room, they will see a library, and if they were to investigate inside the room, they will find the silver key to open the door that requires it.
+
+Once they get inside, they will see open jail cells, and in one of the jail cells, it has the gold key the player needs to reach to the end. Once the player unlocks the door they will progress further into the room and find a gold key waiting for them, originally there would be enemies waiting for them in front of the key, but there are none at the moment.
+
+Once they open the door, they would be greeted to the boss room where the final boss would be waiting inside on their throne. After they kill the boss, they will see a door behind the throne, the door requires a golden key, but they didn't see a gold key inside the room, however, once they turn around from the door, they will see a button behind the throne, pushing it will activate the secret underneath the throne, the player will find the gold key they need to unlock the door, once they unlock it, they will find a portal, and once they set their foot in, the player has completed the level.
+
+![Screenshot (898)](https://user-images.githubusercontent.com/91509564/204453691-d02ae56f-c3f4-4b98-907d-538e4b7ef5df.png)
+![Screenshot (899)](https://user-images.githubusercontent.com/91509564/204453727-c4b3b470-037b-4684-a645-4a65deda46be.png)
+![Screenshot (900)](https://user-images.githubusercontent.com/91509564/204453769-ec76004b-3017-4ffb-bdee-482ca5201e53.png)
+![Screenshot (901)](https://user-images.githubusercontent.com/91509564/204453780-27e043a0-508f-4671-869c-87c8d08ec418.png)
+![Screenshot (902)](https://user-images.githubusercontent.com/91509564/204453808-964047fb-8ab0-4849-a064-45a989167ee5.png)
+![Screenshot (903)](https://user-images.githubusercontent.com/91509564/204453811-8478dd94-b9f9-4998-a6e8-3298d3f3c397.png)
+![Screenshot (904)](https://user-images.githubusercontent.com/91509564/204453817-08b88774-8977-4977-83a7-19ce0947723c.png)
+![Screenshot (905)](https://user-images.githubusercontent.com/91509564/204453826-9bedf0f7-f6d3-4685-8eca-706847bfc6bc.png)
+![Screenshot (907)](https://user-images.githubusercontent.com/91509564/204453834-f0cb0c3c-571f-4de6-8083-f6c29e436f59.png)
+![Screenshot (897)](https://user-images.githubusercontent.com/91509564/204453843-89df9c31-b516-4307-998f-abf582846de6.png)
+
