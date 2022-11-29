@@ -36,3 +36,13 @@ Completing through room 4, the player will then walk into room 5 which is suppos
 ![Screenshot (887)](https://user-images.githubusercontent.com/91509564/204446213-b32ad77a-f8eb-46f1-a384-0f721ed22ecb.png)
 ![Screenshot (888)](https://user-images.githubusercontent.com/91509564/204446217-787e983a-b987-459b-a97c-0c50ab0a0996.png)
 
+Once they enter into room 6, they are introduce to the great hall, the biggest room in the castle, in this room, the player can see just how old this castle is, some parts of the great hall is destroyed and some of the parts have fell to the ground in the dangerous water that leaked inside the first floor of the great hall. Luckily, some pillars that fell into the water are positioned for the player to jump onto like platforms to get across since some of the other collapsed pillars are blocking the other pathways the player could have taken. Once the player is able to reach the third floor, they will find a strange hole in the castle, and inside this hole, is a mysterious portal that will take them to room 7, the final room.
+
+![Screenshot (889)](https://user-images.githubusercontent.com/91509564/204447462-b9fe6568-e603-4382-a3fe-93b418cf11da.png)
+![Screenshot (890)](https://user-images.githubusercontent.com/91509564/204447486-172fc747-0cfe-4eb2-ac6e-e7ec0a2b1217.png)
+![Screenshot (891)](https://user-images.githubusercontent.com/91509564/204447491-25a31ae8-f260-491d-ac81-663a4acf2e3d.png)
+![Screenshot (892)](https://user-images.githubusercontent.com/91509564/204447493-fcf0503f-2b18-4170-9f2d-731b223a608e.png)
+![Screenshot (893)](https://user-images.githubusercontent.com/91509564/204447505-d0ab179e-4e4d-415b-89e9-4da1b0fc3290.png)
+![Screenshot (894)](https://user-images.githubusercontent.com/91509564/204447523-b6437fd3-edd6-4fec-830f-076148907cd7.png)
+![Screenshot (895)](https://user-images.githubusercontent.com/91509564/204447536-fb2ad350-b731-42d2-9e65-b27b13d8382d.png)
+![Screenshot (896)](https://user-images.githubusercontent.com/91509564/204447545-55a7abc9-2c95-47f7-a37c-89d73361485e.png)
